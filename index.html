@@ -36,59 +36,50 @@
 </head>
 <body>
 <main>
-  <p class="brand">GHOST BEAM</p>
+<p class="brand">GHOST BEAM</p>
   <h1>Privacy Policy</h1>
   <p class="updated"><strong>Effective date:</strong> 01/01/2027</p>
-  <p>This policy explains how <strong>[INSERT DEVELOPER OR BUSINESS LEGAL NAME]</strong> (“we,” “us,” or “our”) handles information when you use the Ghost Beam Android application (“Ghost Beam” or “the app”). For privacy questions, contact <a href="mailto:[INSERT SUPPORT EMAIL]">[INSERT SUPPORT EMAIL]</a>.</p>
+  <p>This policy explains how we handles information when you use Ghost Beam. For privacy questions, contact <a href="mailto:[innovations.lmtd@gmail.com]">[innovations.lmtd@gmail.com]</a>.</p>
 
-  <h2>At a glance</h2>
-  <p>Ghost Beam transfers files between nearby devices by showing and scanning QR codes. File contents are processed on the participating devices and transferred optically; Ghost Beam does not upload transferred files to a developer-operated server. The transfer itself works offline. Google Play connectivity is used to buy or restore the lifetime unlock.</p>
+  <h2>Overview</h2>
+  <p>Ghost Beam does not require an account. We do not operate a server that collects your files or other information from the app. Your files remain on the devices involved in a transfer unless you choose to save or share a received file using another app or storage provider.</p>
 
-  <h2>Information the app processes on your devices</h2>
+  <h2>Information handled by the app</h2>
+  <p>Ghost Beam handles information on your device to provide its features, including:</p>
   <ul>
-    <li><strong>Camera frames and QR contents:</strong> When you scan, the camera preview is analyzed on your device to read transfer QR codes. The app does not save or upload the camera image. QR codes can contain transfer setup details, encrypted file chunks, progress information, or a completion receipt.</li>
-    <li><strong>Files you choose to send:</strong> The app reads the file selected through Android’s document picker. It may make temporary copies in Ghost Beam’s private app storage to prepare, compress, hash, and send the file.</li>
-    <li><strong>Files you receive:</strong> The app temporarily stores transfer data in private app storage while receiving and verifying it. After verification, you choose the destination using Android’s save picker. The saved file is then managed by the destination you selected.</li>
-    <li><strong>Transfer state:</strong> The app processes a temporary session identifier, file name and size, cryptographic hashes, chunk counts, and receive progress. A local checkpoint can be retained to resume an interrupted receive.</li>
-    <li><strong>Purchase entitlement:</strong> After Google Play confirms the lifetime purchase, Ghost Beam stores a local unlock flag in app preferences. Google Play handles the purchase transaction and account ownership checks.</li>
+    <li>Camera images while you scan. The app uses these on your device and does not send or save them.</li>
+    <li>Files you choose to send or receive, which may be held temporarily in the app’s private storage during a transfer.</li>
+    <li>Basic transfer details, such as file name, file size, and progress, used to complete or resume a transfer.</li>
+    <li>A local record that the lifetime purchase has been confirmed.</li>
   </ul>
+  <p>We do not use this information for advertising, and we do not sell it.</p>
 
-  <h2>Camera permission</h2>
-  <p>Ghost Beam requests camera access only when you start scanning. The camera is used to read QR codes for the transfer flow. Camera frames are processed on-device and are not sent to Ghost Beam or a developer server. You can deny or revoke camera access in Android settings; scanning and receiving will then be unavailable.</p>
+  <h2>Camera and files</h2>
+  <p>The app uses the camera only when you choose to scan. You can deny or revoke camera access in Android settings; scanning will not be available while access is denied.</p>
+  <p>Files are selected and saved using Android’s system file pickers. Temporary app copies may remain while a transfer is active or paused so it can continue. Cancelling a transfer asks Ghost Beam to remove its temporary transfer data. Files saved to a location you choose are separate copies and remain there until you or that storage provider deletes them.</p>
 
-  <h2>File transfers and encryption</h2>
-  <p>Files move between the sender’s display and the receiver’s camera using QR codes. Transfer chunks are encrypted by the app before display and authenticated by the receiving app. Setup codes contain public session information and key-agreement data; users are asked to compare a verification code on both devices. The current prototype uses X25519, HKDF-SHA-256, and AES-GCM. This custom protocol has not received an independent security audit.</p>
-  <p>Transfer files and progress data are held in the app’s private storage while needed. Cancelling a transfer asks the app to remove its temporary transfer data. If a receive is interrupted, partial data may remain so the app can offer resume behavior. You can remove all app-private data by clearing Ghost Beam’s storage or uninstalling it. Files that you save to a user-selected folder are separate copies; manage or delete those through the Files app or the storage provider you chose.</p>
-
-  <h2>Google Play Billing</h2>
-  <p>Ghost Beam offers a one-time lifetime unlock with Google Play Billing. The app queries Google Play for product information and purchase ownership, launches Google Play checkout, acknowledges completed purchases, and can query purchases to restore access. Pending or cancelled transactions do not unlock the app.</p>
-  <p>Google Play processes the payment and related account or transaction information under Google’s terms and privacy policy. Ghost Beam does not receive your payment card details. The app stores a local entitlement flag after a purchase is confirmed so the already-unlocked device can continue using file transfer offline. Restoring ownership after reinstall, clearing app data, or using another device requires the purchasing Google account and access to Google Play. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google Play’s purchase terms for information about Google’s handling of purchases.</p>
+  <h2>Google Play purchases</h2>
+  <p>Ghost Beam offers a one-time lifetime purchase through Google Play. Google processes payment and purchase information under its own terms and privacy policy. We do not receive your payment card details. The app checks purchase status with Google Play and saves a local unlock record after the purchase is confirmed.</p>
+  <p>Restoring a purchase after reinstalling the app, clearing app data, or moving to another device requires access to the Google account used for the purchase and Google Play. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for information about Google’s handling of account and purchase information.</p>
 
   <h2>Network access and sharing</h2>
-  <p>The app includes network permissions because Google Play Billing needs connectivity for purchase and restore operations. Ghost Beam does not use network access to transfer your files, and the app has no developer-operated file-transfer server. We do not sell file contents or use them for advertising.</p>
-  <p>When you save a received file through Android’s picker, the selected folder may be local or provided by another service, such as a cloud-storage provider. That provider handles the saved file under its own terms and privacy policy. Ghost Beam does not control what happens to a file after you save or share it through another app or provider.</p>
+  <p>Internet access is used for Google Play purchase and restore features. It is not used to send your files to us. If you save or share a file through another app or provider, that service handles the file under its own privacy policy and terms.</p>
 
-  <h2>Analytics and diagnostics</h2>
-  <p>Ghost Beam does not include an advertising SDK or a developer-operated analytics service. The app does not intentionally send transfer contents, camera frames, or diagnostic logs to us. Android or the device manufacturer may provide system-level diagnostics according to their own settings and policies.</p>
+  <h2>Analytics</h2>
+  <p>Ghost Beam does not include an advertising service or a developer-operated analytics service. We do not receive camera images or transferred files from the app.</p>
 
-  <h2>Retention and deletion</h2>
-  <p>Temporary file and resume data remain in Ghost Beam’s private storage only as needed for the app’s transfer and recovery flows. The local lifetime-unlock flag remains until app data is cleared or Ghost Beam is uninstalled. The purchase remains associated with your Google Play account and can be restored through Google Play. Saved files in destinations you chose are not removed when you clear Ghost Beam’s app data.</p>
-  <p>To remove app-private data, use Android Settings → Apps → Ghost Beam → Storage → Clear storage (the wording can vary by device), or uninstall Ghost Beam. Delete any files you saved separately using the app or provider that manages their destination.</p>
+  <h2>Storage and deletion</h2>
+  <p>Temporary transfer information and the local purchase record are stored in the app’s private storage. You can remove this app data in Android Settings → Apps → Ghost Beam → Storage → Clear storage, or by uninstalling the app. Clearing app data does not delete files you previously saved to another location. A purchase can be restored through Google Play.</p>
 
   <h2>Children</h2>
-  <p>Ghost Beam is a general file-transfer utility and is not designed specifically for children. We do not knowingly collect children’s personal information through a developer-operated service.</p>
+  <p>Ghost Beam is not designed specifically for children. We do not knowingly collect children’s personal information through a developer-operated service.</p>
 
   <h2>Changes to this policy</h2>
-  <p>We may update this policy when Ghost Beam or its data practices change. We will post the revised policy at the same public URL and update the effective date above.</p>
+  <p>We may update this policy when our privacy practices change. We will post updates at the same public URL and revise the effective date above.</p>
 
   <h2>Contact</h2>
-  <p><strong>[INSERT DEVELOPER OR BUSINESS LEGAL NAME]</strong><br>
-  Privacy contact: <a href="mailto:[INSERT SUPPORT EMAIL]">[INSERT SUPPORT EMAIL]</a><br>
-  Address: [INSERT BUSINESS POSTAL ADDRESS IF REQUIRED]</p>
+  Privacy contact: <a href="mailto:[innovations.lmtd@gmail.com]">[innovations.lmtd@gmail.com]</a><br>
 
-  <footer>
-    <p>Before publishing, replace every bracketed placeholder with accurate developer contact details and the publication date. Host this page at a stable public HTTPS URL for your Google Play listing.</p>
-  </footer>
 </main>
 </body>
 </html>
